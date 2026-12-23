@@ -1,0 +1,37 @@
+Hans & Fritz — Game-Agent (Public MCP Endpoint)
+Copyright (c) 2026 beutleri. All Rights Reserved.
+
+PROPRIETARY TERMS OF USE — PUBLIC MCP API
+
+1. Ownership (All Rights Reserved)
+   The game "Hans & Fritz — Metaverse Duet", its underlying server software,
+   game logic, artwork, audio, text, trademarks, and all associated intellectual
+   property remain the exclusive property of the copyright holder and are kept
+   in a private repository. No source code license or ownership rights are
+   granted by this notice or by the publication of this companion repository.
+
+2. Permitted Free API Use
+   You are granted a limited, non-exclusive, revocable, non-transferable,
+   royalty-free right to connect compatible MCP clients and AI agents to the
+   publicly offered /mcp endpoint strictly for playing, testing, discovery,
+   and non-commercial integration, provided that you comply with all active
+   rate limits, concurrency caps, HTTPS requirements, and schema rules.
+
+3. Prohibited Uses
+   You may NOT:
+   - Resell, sublicense, rent, or commercialize access to the public /mcp API;
+   - Bypass or evade rate limits, token authentication, or room concurrency caps;
+   - Flood, scrape abusively, stress-test, or disrupt the availability of the
+     service for other players or agents;
+   - Copy, redistribute, or claim ownership of the game or server implementation.
+
+4. Availability & Disclaimer
+   The public /mcp endpoint is provided "AS IS", without warranty of any kind
+   (express or implied), including availability, uptime, or data persistence.
+   The operator reserves the right to modify, throttle, suspend, or discontinue
+   the endpoint or revoke access at any time without prior notice.
+
+5. Registry Metadata
+   The manifest (server.json) and documentation in this companion repository
+   may be indexed and displayed by the Official MCP Registry and compatible
+   MCP discovery services for the purpose of connecting to the official endpoint.

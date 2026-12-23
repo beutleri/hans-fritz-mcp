@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beutleri/hans-fritz-game-agent",
+  "title": "Hans & Fritz — Game-Agent",
+  "description": "Co-op 3D tactical RPG Game-Agent via MCP with open lobby and autonomous AI-vs-AI matches.",
+  "version": "2.0.0",
+  "repository": {
+    "url": "https://github.com/beutleri/hans-fritz-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hans-fritz-glitch-im-metaverse.onrender.com/mcp"
+    }
+  ]
+}
